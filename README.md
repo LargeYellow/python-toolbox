@@ -10,6 +10,6 @@
 | **文件管理** | `flatten_copy.py` | 提取子目录下所有文件到单层目录（自动处理重名） | `python flatten_copy.py` |
 
 ## 🚀 如何使用
-1. 克隆仓库：`git clone https://github.com/yourname/python-toolbox.git`
+1. 克隆仓库：`git clone https://github.com/LargeYellow/python-toolbox.git`
 2. 安装依赖（如有）：`pip install -r requirements.txt`
 3. 进入对应目录运行脚本。
